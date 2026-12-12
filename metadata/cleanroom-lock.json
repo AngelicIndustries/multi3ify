@@ -103,5 +103,10 @@
     "archiveSha256": "cbc8459eaf85d3a00fd46c3c8b9343838d2c81b9c5482de6757f5b10afd36b62",
     "universalSha256": "31e641a2d16b0319c53b39d2947db5a914a5c66940a8c411f052a24efeae541a",
     "documentSha256": "7d4d01cc1271680289b55286bd1bd53ea2126b802d993abeb9bc6d3d36149c85"
+  },
+  "0.7.20-alpha": {
+    "archiveSha256": "faf6a83b785365f1e23d30a443be1d3cfa92b8d03d25eeb416296f45b087d937",
+    "universalSha256": "98314e3a3ba62c8e52d75f00381dc717d9cf0a16e47a8ed487d5e59fcc4ca1cf",
+    "documentSha256": "125e989fbc14abb32c64bc45f49a23e380bc10083bc0b5c2bc738ba68fb063c7"
   }
 }
