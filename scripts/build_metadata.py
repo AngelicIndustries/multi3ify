@@ -36,9 +36,8 @@ RELEASES_API = "https://api.github.com/repos/GTNewHorizons/lwjgl3ify/releases"
 UNIMIXINS_PLUGIN = "io.github.legacymoddingmc.unimixins.all.AllCore"
 LITELOADER_UID = "com.mumfrey.liteloader"
 LITELOADER_VERSION = "1.7.10_04-lwjgl3ify"
-# LiteLoader for 1.7.10 has not changed since 2014. The helper verifies this
-# hash at launch, and the LiteLoader launch test downloads it on every build.
-LITELOADER_URL = "https://dl.liteloader.com/versions/com/mumfrey/liteloader/1.7.10_04/liteloader-1.7.10_04.jar"
+# Mirror the unmodified release because dl.liteloader.com often returns HTTP 500.
+LITELOADER_URL = "https://maven.angelic.industries/releases/com/mumfrey/liteloader/1.7.10_04/liteloader-1.7.10_04.jar"
 LITELOADER_SHA256 = "a30e91e7abfcf482fd740893a207e2e00eb6a24d3909bfa2939a13b3c1703b7b"
 LITELOADERLOADER_PLUGIN = "com.midnight.liteloaderloader.core.LiteloaderLoader"
 CACHE_SCHEMA = 1

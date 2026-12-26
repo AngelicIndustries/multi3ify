@@ -154,6 +154,8 @@ class MetadataTests(unittest.TestCase):
             variant = json.loads((target / (meta.LITELOADER_VERSION + ".json")).read_bytes())
             self.assertNotIn("mainClass", variant)
             self.assertNotIn("libraries", variant)
+            self.assertIn("-Dmulti3ify.liteloaderUrl=https://maven.angelic.industries/releases/"
+                          "com/mumfrey/liteloader/1.7.10_04/liteloader-1.7.10_04.jar", variant["+jvmArgs"])
             self.assertIn("-Dmulti3ify.liteloaderSha256=" + meta.LITELOADER_SHA256, variant["+jvmArgs"])
             self.assertIn("-Dmulti3ify.liteloaderloaderUrl=" + LITELOADERLOADER["url"], variant["+jvmArgs"])
             self.assertIn({"uid": meta.LWJGL3IFY_UID, "suggests": "latest"}, variant["requires"])
