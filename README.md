@@ -11,7 +11,7 @@ the standard Prism packages and custom Minecraft profiles.
 1. Set **Settings -> APIs -> Services -> Metadata Server** to:
 
    ```text
-   https://angelicindustries.github.io/multi3ify/
+   https://angelicindustries.github.io/multi3ify/v1/
    ```
 
    Or more memorable:
